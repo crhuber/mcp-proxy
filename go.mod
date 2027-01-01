@@ -1,10 +1,10 @@
 module mcp-proxy
 
-go 1.25.5
+go 1.26
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
+	github.com/urfave/cli/v3 v3.15.2
 	gopkg.in/yaml.v3 v3.0.1
 )
 
